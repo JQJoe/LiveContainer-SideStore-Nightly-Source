@@ -14,16 +14,16 @@
       "localizedDescription": "Community-maintained index of the official LiveContainer + SideStore Nightly release. No stable fallback.",
       "iconURL": "https://github.com/LiveContainer.png",
       "version": "3.8.15",
-      "versionDate": "2026-12-05",
+      "versionDate": "2026-12-14",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-      "size": 22028267,
+      "size": 22030240,
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-05",
+          "date": "2026-12-14",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22028267,
-          "localizedDescription": "Official combined Nightly • build 3.8.15 • 2026-12-05 • nightly-835469889-2026-12-05T05:58:10Z"
+          "size": 22030240,
+          "localizedDescription": "Official combined Nightly • build 3.8.15 • 2026-12-14 • nightly-877520973-2026-12-14T02:54:47Z"
         }
       ]
     }
